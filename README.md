@@ -31,7 +31,16 @@ proyecto_nba/
 - PlayerStatistics.csv (contiene estadisticas por partido de jugadores en temporada regular y playoffs de la NBA)
 - Players.csv (Para filtrar por posicion)
 
+Debido a las restricciones de tamaño de GitHub, el archivo completo
+`PlayerStatistics.csv` no se incluye en el repositorio.
+
+El dataset original puede obtenerse desde:
+https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores
+
+El análisis puede reproducirse colocando el archivo en la carpeta `data/`.
+
 Análisis Exploratorio de Datos (EDA)
+
 
 Antes de realizar los análisis y comparaciones, se llevó a cabo un análisis exploratorio de datos (EDA) con el objetivo de comprender la estructura del dataset, detectar inconsistencias y preparar la información para el análisis estadístico.
 
